@@ -1,0 +1,26 @@
+[
+    {
+        "amount": 240,
+        "category": "Fruits",
+        "date": "2026-04-16",
+        "note": "healthy"
+    },
+    {
+        "amount": 50,
+        "category": "Chips",
+        "date": "2026-04-18",
+        "note": "I am Hungry "
+    },
+    {
+        "amount": 60,
+        "category": "Biscuits",
+        "date": "2026-04-22",
+        "note": "Emergency"
+    },
+    {
+        "amount": 30,
+        "category": "chips",
+        "date": "2026-04-23",
+        "note": ""
+    }
+]
